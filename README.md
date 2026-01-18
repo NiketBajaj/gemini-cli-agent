@@ -2,8 +2,6 @@
 
 A lightweight, powerful AI terminal assistant powered by Google's **Gemini 1.5 Flash**. This tool allows you to converse with an AI that can understand your codebase, execute shell commands, and help you debug or automate tasks directly from your command line.
 
-![Gemini CLI Preview](https://via.placeholder.com/800x400?text=Gemini+CLI+Agent+Preview)
-
 ## 🚀 Features
 
 *   **Natural Language Control**: Ask complex questions like *"List all TypeScript files and summarize what they do."*
